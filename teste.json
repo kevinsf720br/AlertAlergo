@@ -1,0 +1,32 @@
+{
+  "mac": "DC:0D:30:23:02:A8",
+  "name": "AlertAlerg",
+  "interval_ms": 1300,
+  "pin": "000000",
+  "key_ms": 100,
+  "tx_power": 0,
+  "slots": [
+    {
+      "slot_number": 1,
+      "ad_type": 2,
+      "uuid": "FDA50693A4E24FB1AFCFC6EB07647825",
+      "major": 0,
+      "minor": 26049
+    },
+    {
+      "slot_number": 2,
+      "ad_type": 16,
+      "url_content": "Joao"
+    },
+    {
+      "slot_number": 3,
+      "ad_type": 16,
+      "url_content": "Penicilina"
+    },
+    {
+      "slot_number": 4,
+      "ad_type": 16,
+      "url_content": "Surdez"
+    }
+  ]
+}
